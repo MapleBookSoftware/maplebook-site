@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" role="img" aria-label="Buck, an oak leaf in a navy ball cap, waving and holding an acorn">
+  <!-- legs -->
+  <line x1="172" y1="290" x2="165" y2="352" stroke="#2E3A14" stroke-width="19" stroke-linecap="round"/>
+  <line x1="172" y1="290" x2="165" y2="352" stroke="#7FA84A" stroke-width="12" stroke-linecap="round"/>
+  <line x1="228" y1="290" x2="235" y2="352" stroke="#2E3A14" stroke-width="19" stroke-linecap="round"/>
+  <line x1="228" y1="290" x2="235" y2="352" stroke="#7FA84A" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="156" cy="362" rx="23" ry="10" fill="#2E3A14"/>
+  <ellipse cx="244" cy="362" rx="23" ry="10" fill="#2E3A14"/>
+  <!-- leaf: outline pass, then fill pass -->
+  <g fill="#2E3A14" stroke="#2E3A14" stroke-width="14">
+    <ellipse cx="200" cy="182" rx="64" ry="128"/>
+    <ellipse cx="200" cy="64" rx="36" ry="42"/>
+    <ellipse cx="128" cy="100" rx="46" ry="30" transform="rotate(-30 128 100)"/><ellipse cx="108" cy="174" rx="54" ry="33"/><ellipse cx="126" cy="246" rx="46" ry="28" transform="rotate(28 126 246)"/>
+    <ellipse cx="272" cy="100" rx="46" ry="30" transform="rotate(30 272 100)"/><ellipse cx="292" cy="174" rx="54" ry="33"/><ellipse cx="274" cy="246" rx="46" ry="28" transform="rotate(-28 274 246)"/>
+  </g>
+  <g fill="#7FA84A">
+    <ellipse cx="200" cy="182" rx="64" ry="128"/>
+    <ellipse cx="200" cy="64" rx="36" ry="42"/>
+    <ellipse cx="128" cy="100" rx="46" ry="30" transform="rotate(-30 128 100)"/><ellipse cx="108" cy="174" rx="54" ry="33"/><ellipse cx="126" cy="246" rx="46" ry="28" transform="rotate(28 126 246)"/>
+    <ellipse cx="272" cy="100" rx="46" ry="30" transform="rotate(30 272 100)"/><ellipse cx="292" cy="174" rx="54" ry="33"/><ellipse cx="274" cy="246" rx="46" ry="28" transform="rotate(-28 274 246)"/>
+  </g>
+  <!-- faint veins -->
+  <g stroke="#5E8A33" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.55">
+    <path d="M200 228 V298"/><path d="M194 246 L120 256"/><path d="M206 246 L280 256"/><path d="M150 174 L90 174"/><path d="M250 174 L310 174"/><path d="M152 120 L112 100"/><path d="M248 120 L288 100"/>
+  </g>
+  <!-- cap -->
+  <path d="M158 74 Q158 24 200 22 Q242 24 242 74 Z" fill="#23395B" stroke="#2E3A14" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M200 24 V72" stroke="#3B5683" stroke-width="4"/>
+  <path d="M158 72 Q212 62 270 76 Q276 88 262 90 Q208 82 158 84 Z" fill="#C8322F" stroke="#2E3A14" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="200" cy="22" r="7" fill="#C8322F" stroke="#2E3A14" stroke-width="4"/>
+  <!-- face -->
+  <circle cx="160" cy="196" r="13" fill="#E9806E" opacity="0.75"/>
+  <circle cx="240" cy="196" r="13" fill="#E9806E" opacity="0.75"/>
+  <ellipse cx="179" cy="160" rx="11" ry="13" fill="#1C1A14"/>
+  <circle cx="183" cy="155" r="4" fill="#FFFFFF"/>
+  <ellipse cx="221" cy="160" rx="11" ry="13" fill="#1C1A14"/>
+  <circle cx="225" cy="155" r="4" fill="#FFFFFF"/>
+  <path d="M184 194 Q200 214 216 194 Z" fill="#7A2618" stroke="#2E3A14" stroke-width="4" stroke-linejoin="round"/>
+  <!-- right arm, waving -->
+  <line x1="262" y1="206" x2="336" y2="150" stroke="#2E3A14" stroke-width="19" stroke-linecap="round"/>
+  <line x1="262" y1="206" x2="336" y2="150" stroke="#7FA84A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="336" cy="150" r="11" fill="#7FA84A" stroke="#2E3A14" stroke-width="3.5"/>
+  <!-- acorn, then left arm holding it -->
+  <ellipse cx="66" cy="292" rx="17" ry="21" fill="#C98A4B" stroke="#2E3A14" stroke-width="4"/>
+  <path d="M46 282 Q66 252 86 282 Z" fill="#7A4F2A" stroke="#2E3A14" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M66 262 L69 250" stroke="#2E3A14" stroke-width="4" stroke-linecap="round"/>
+  <line x1="140" y1="222" x2="78" y2="268" stroke="#2E3A14" stroke-width="19" stroke-linecap="round"/>
+  <line x1="140" y1="222" x2="78" y2="268" stroke="#7FA84A" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="78" cy="270" r="11" fill="#7FA84A" stroke="#2E3A14" stroke-width="3.5"/>
+</svg>
